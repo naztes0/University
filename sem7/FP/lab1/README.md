@@ -11,6 +11,7 @@
 ## Запуск
 
 ```bash
+cd lab1
 brew services start mysql
 mysql -u root < sql/schema.sql
 cabal run
