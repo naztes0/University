@@ -1,0 +1,21 @@
+cabal-version: 3.0
+name: lab3
+version: 0.1.0.0
+build-type: Simple
+
+executable lab3
+    main-is: Main.hs
+    hs-source-dirs: app, src
+    other-modules: TextModel, Palindrome
+    build-depends: base >=4.20 && <5, array >=0.5 && <0.6, containers >=0.6 && <0.8
+    default-language: Haskell2010
+    ghc-options: -Wall
+
+test-suite lab3-tests
+    type: exitcode-stdio-1.0
+    main-is: TestMain.hs
+    hs-source-dirs: test, src
+    other-modules: TextModel, Palindrome
+    build-depends: base >=4.20 && <5, array >=0.5 && <0.6, containers >=0.6 && <0.8, HUnit >=1.6 && <1.7
+    default-language: Haskell2010
+    ghc-options: -Wall

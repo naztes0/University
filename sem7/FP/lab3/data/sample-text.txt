@@ -1,0 +1,11 @@
+Programming languages use variables, functions, and data types to describe computations.
+In Haskell, a function receives an input and returns a result. Pure functions always
+produce the same result for the same input and do not change external state.
+
+A string is a sequence of characters. A program can examine each character,
+compare parts of a string, and find patterns in text. The palindrome racecar,
+for example, reads the same from left to right and from right to left.
+
+Other examples of palindromic words are level, radar, and civic.
+The short word noon, also reads the same in both directions. The word refer,
+is another example, while the word algorithm is not a palindrome.
